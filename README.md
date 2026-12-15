@@ -1,20 +1,33 @@
-# [Your name here]'s-Lab-Hub
-for [Interactive Device Design](https://github.com/FAR-Lab/Developing-and-Designing-Interactive-Devices/)
+# Interactive Device Design — Fall 2026
 
-Please place links here to the README.md's for each of your labs here:
+**Bowei Huang (bh654)**  
+Cornell Tech
 
-[Lab 1. Recreating the Masters](Lab%201/)
+## Final Project
 
-[Lab 2. Interactive Prototyping: The Clock of Pi](Lab%202/)
+### ChromaKeys — Interactive Christmas Music Tree
 
-[Lab 3. Chatterboxes](Lab%203/)
+[View Final Project Documentation](./final-project/README.md)
 
-[Lab 4. Ph-UI!!!](Lab%204/)
+[View Project Code](./final-project/chromakeys_final.py)
 
-[Lab 5. Observant Systems](Lab%205/)
+[Original Team Project](https://github.com/yw2895-ship-it/Interactive-Lab-Hub/tree/Fall2026/final-project)
 
-[Lab 6. Little Interactions Everywhere](Lab%206/)
+**Team Members**
+- Bowei Huang (bh654)
+- Yilin Wu (yw2895)
+- Shenye Wang (sw2486)
 
+---
+
+## Labs
+
+- [Lab 1](./Lab%201/README.md)
+- [Lab 2](./Lab%202/README.md)
+- [Lab 3](./Lab%203/README.md)
+- [Lab 4](./Lab%204/README.md)
+- [Lab 5](./Lab%205/README.md)
+- [Lab 6](./Lab%206/README.md)
 Final Project
 
 
