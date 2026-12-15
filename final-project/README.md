@@ -76,6 +76,9 @@ Team responsibilities and final contributions are documented in the **Team Contr
 - Screws, spacers, hot glue, paint, and decorative paper
 - [3D-printed Santa figure](3d_printer/Santa_75mm.stl)
 
+### Fall-back Plan
+
+If the proximity sensor cannot reliably detect Santa, we can use a physical button to start the interaction instead. If the servo becomes unstable, we can keep the star in a fixed position and use the LEDs and music to indicate completion. This way, users can still complete the musical memory activity even if one of the hardware components fails.
 
 ## 2. Functioning project
 
