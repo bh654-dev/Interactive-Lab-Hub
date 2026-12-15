@@ -28,6 +28,5 @@ Cornell Tech
 - [Lab 4](./Lab%204/README.md)
 - [Lab 5](./Lab%205/README.md)
 - [Lab 6](./Lab%206/README.md)
-Final Project
 
 
