@@ -1,0 +1,11 @@
+Pillow
+pygame
+gpiozero
+Adafruit-Blinka
+adafruit-circuitpython-seesaw
+adafruit-circuitpython-ssd1306
+adafruit-circuitpython-apds9960
+sparkfun-qwiic-button
+sparkfun-qwiic-joystick
+sparkfun-qwiic-twist
+sparkfun-pi-servo-hat
